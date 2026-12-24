@@ -24,6 +24,7 @@ export interface Purchased {
       フリガナ: string;
       セット名: string;
       種類:string;
+      画像:string | null;
 }
 
 //DB未完成型のデータ
