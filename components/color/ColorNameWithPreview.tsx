@@ -1,4 +1,3 @@
-import { Color } from "@/types/types";
 import { Pressable,StyleSheet,Text,View } from "react-native";
 import { useRef} from "react";
 
@@ -10,8 +9,13 @@ type PreviewInfo = {
     height: number;
 };
 
+type ProductNameInfo = {
+    商品名: string;
+    画像:string | null;
+};
+
 type Props = {
-    item:Color;
+    item:ProductNameInfo;
     isDesktop:boolean;
     onPreviewShow:(info:PreviewInfo) => void;
     onPreviewHide: () => void;
@@ -40,10 +44,7 @@ export function ColorNameWithPreview({
         });
     };
 
-    // const handleHoverOut = () => {
-     
-    //     setIsHovered(false);
-    // };
+
 
 
     if (!isDesktop || !imageUrl) {
